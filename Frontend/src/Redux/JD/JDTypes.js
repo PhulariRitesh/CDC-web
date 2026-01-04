@@ -1,0 +1,9 @@
+export const SET_ROLE = 'SET_ROLE';
+export const SET_DESIGNATION = 'SET_DESIGNATION';
+export const SET_DESCRIPTION = 'SET_DESCRIPTION';
+export const SET_LOCATION = 'SET_LOCATION';
+export const SET_BOND = 'SET_BOND';
+export const SET_TYPE = 'SET_TYPE';
+export const SET_JOINING = 'SET_JOINNG';
+export const SET_HIRES = 'SET_HIRES';
+export const SET_WEEKDAYS = 'SET_WEEKDAYS';
